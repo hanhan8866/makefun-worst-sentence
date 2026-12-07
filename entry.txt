@@ -1,0 +1,1 @@
+Nice PR — I rewrote the whole thing in a separate branch because reviewing your variable names took longer than rewriting them, so just approve mine.
