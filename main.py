@@ -9,9 +9,8 @@ newline, keeping the file identical to the string that was measured.
 import os
 
 REVIEW_LINE = (
-    "Nice PR — I rewrote the whole thing in a separate branch because "
-    "reviewing your variable names took longer than rewriting them, so just "
-    "approve mine."
+    "I approved it anyway — the failing test was the one part I didn't "
+    "understand, so I pretended it wasn't there."
 )
 
 chars = len(REVIEW_LINE)
